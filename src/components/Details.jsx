@@ -11,7 +11,7 @@ import {
 } from "react-bootstrap";
 
 const Details = () => {
-  const { city } = useParams();
+  const { city, country } = useParams();
   const navigate = useNavigate();
 
   const [weatherData, setWeatherData] = useState(null);
@@ -22,7 +22,7 @@ const Details = () => {
 
   useEffect(() => {
     fetch(
-      `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${API_KEY}&units=metric&lang=it`,
+      `https://api.openweathermap.org/data/2.5/weather?q=${city},${country}&appid=${API_KEY}&units=metric&lang=it`,
     )
       .then((response) => {
         if (!response.ok) {

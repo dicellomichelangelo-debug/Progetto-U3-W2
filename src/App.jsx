@@ -14,7 +14,7 @@ function App() {
         <main className="flex-grow-1 bg-p">
           <Routes>
             <Route path="/" element={<Home />} />
-            <Route path="/Details/:city" element={<Details />} />
+            <Route path="/Details/:city/:country" element={<Details />} />
           </Routes>
         </main>
         <footer>

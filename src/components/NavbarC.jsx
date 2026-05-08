@@ -34,7 +34,7 @@ const NavbarC = function () {
               <Form.Control
                 type="text"
                 placeholder="Cerca una località es. Roma,It"
-                className=" mr-sm-2 border-secondary"
+                className=" me-4 border-secondary"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
               />

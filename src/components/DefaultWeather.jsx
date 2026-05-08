@@ -31,8 +31,8 @@ const DefaultWeather = ({ loc, country }) => {
 
   return (
     <Card
-      onClick={() => navigate(`/Details/${loc}`)}
-      className="shadow-sm bg-primary border-white"
+      onClick={() => navigate(`/Details/${loc}/${country}`)}
+      className="shadow bg-primary border-white"
     >
       <Card.Img
         variant="top"
